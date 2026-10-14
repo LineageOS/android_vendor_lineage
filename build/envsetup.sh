@@ -1013,6 +1013,11 @@ function build_kernel() {
         if [[ "$(_get_build_var_cached TARGET_PROVIDES_STATIC_MODULE_LISTS)" == "true" ]]; then
             find_args+=("!" "-name" "*.modules.load*" "!" "-name" "*.modules.blocklist")
         fi
+        # Some devices can't use a source built dtbo image, in which case they're
+        # checked in next to the prebuilts. Don't delete what won't come back.
+        if [[ "$(_get_build_var_cached TARGET_PROVIDES_PREBUILT_DTBOIMG)" == "true" ]]; then
+            find_args+=("!" "-name" "dtbo.img")
+        fi
         find "${target_kernel_dir}" "${find_args[@]}" -delete
     fi
 
