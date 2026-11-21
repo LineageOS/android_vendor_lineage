@@ -1,5 +1,12 @@
 PATH_OVERRIDE_SOONG := $(shell echo $(TOOLS_PATH_OVERRIDE))
 
+# Fail early if a project the device asked us to track is not in the tree.
+ifneq ($(TARGET_KERNEL_PLATFORM_TARGET),)
+$(foreach p,$(TARGET_KERNEL_SOURCE_STEM),\
+    $(if $(wildcard $(KERNEL_PATH)/$(p)),,\
+        $(error TARGET_KERNEL_SOURCE_STEM: '$(KERNEL_PATH)/$(p)' does not exist)))
+endif
+
 # Add variables that we wish to make available to soong here.
 EXPORT_TO_SOONG := \
     KERNEL_ARCH \
@@ -10,8 +17,10 @@ EXPORT_TO_SOONG := \
     KERNEL_PATH \
     PATH_OVERRIDE_SOONG \
     TARGET_KERNEL_CONFIG \
+    TARGET_KERNEL_SOURCE_STEM \
     TARGET_KERNEL_SOURCE \
     TARGET_KERNEL_PLATFORM_TARGET \
+    TARGET_KERNEL_VERSION \
     TARGET_MAX_PAGE_SIZE_SUPPORTED \
     TARGET_PREBUILT_KERNEL_HEADERS
 
