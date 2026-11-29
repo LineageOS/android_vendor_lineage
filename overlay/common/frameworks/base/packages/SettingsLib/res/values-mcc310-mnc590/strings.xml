@@ -4,5 +4,5 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="data_connection_5g_plus" translatable="false">5G UC</string>
+    <string name="data_connection_5g_plus" translatable="false">5G UW</string>
 </resources>
