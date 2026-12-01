@@ -91,6 +91,8 @@
 #   TARGET_KERNEL_PLATFORM_TARGET      = Optional, enables building an external kernel
 #                                          platform tree, this specifies the base target name
 #
+#   TARGET_KERNEL_PLATFORM_TARGET_MODE = Optional, specifies the target build mode (eg. .user, .debug, .test).
+#
 #   TARGET_AUTO_COLLECT_KERNEL_MODULE_DEPS = Optional, automatically collects kernel module
 #                                              dependencies from *_KERNEL_MODULES
 #                                              and include these back to the variable.
@@ -770,7 +772,7 @@ $(TARGET_PREBUILT_INT_KERNEL): $(DEPMOD) $(KERNEL_MODULES_PARTITION_FILE_LIST) $
 			--repo_manifest $(KERNEL_REPO_MANIFEST) \
 			--config=stamp \
 			$(KERNEL_BAZEL_FLAGS) \
-			//$(KERNEL_SRC):$(TARGET_KERNEL_PLATFORM_TARGET)_dist \
+			//$(KERNEL_SRC):$(TARGET_KERNEL_PLATFORM_TARGET)_dist$(TARGET_KERNEL_PLATFORM_TARGET_MODE) \
 			-- --destdir=$(abspath $(KERNEL_OUT))
 	$(if $(BOOT_KERNEL_MODULES),\
 		$(call build-image-kernel-modules-lineage,$(addprefix $(KERNEL_OUT)/,$(BOOT_KERNEL_MODULES)),$(KERNEL_VENDOR_RAMDISK_MODULES_OUT),,$(KERNEL_VENDOR_RAMDISK_DEPMOD_STAGING_DIR),$(KERNEL_VENDOR_RAMDISK_KERNEL_MODULES_LOAD),,,)\
