@@ -1,9 +1,9 @@
 # Entire file updated manually
 readonly android_version=17 # For update-build-desc-fingerprint.sh
 
-readonly os_branch=lineage-24.0
+readonly os_branch=lineage-24.2
 
-readonly prev_common_aosp_tag=android-16.0.0_r4 # December 2025, Android 16 QPR2
-readonly common_aosp_tag=android-17.0.0_r1 # June 2026, Android 17
+readonly prev_common_aosp_tag=android-17.0.0_r1 # June 2026, Android 17
+readonly common_aosp_tag=android-17.0.0_r2 # December 2026, Android 17 QPR2
 
-readonly topic=CP2A
+readonly topic=CP4A
