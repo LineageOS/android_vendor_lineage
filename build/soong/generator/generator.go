@@ -20,6 +20,7 @@ import (
 	"strings"
 
 	"github.com/google/blueprint"
+	"github.com/google/blueprint/pathtools"
 	"github.com/google/blueprint/proptools"
 
 	"android/soong/android"
@@ -206,7 +207,7 @@ func (g *Module) GenerateAndroidBuildActions(ctx android.ModuleContext) {
 	for _, dep_file := range g.properties.Dep_files {
 		dep_file = lineageExpandVariables(ctx, dep_file)
 		globPath := filepath.Join(depRoot, dep_file)
-		paths, err := ctx.GlobWithDeps(globPath, nil)
+		paths, err := ctx.Glob(pathtools.GlobArgs{Pattern: globPath})
 		if err != nil {
 			ctx.ModuleErrorf("unable to glob %s: %s", globPath, err.Error())
 			return
