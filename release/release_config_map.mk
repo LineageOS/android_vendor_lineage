@@ -17,6 +17,6 @@
 local_dir := $(dir $(lastword $(MAKEFILE_LIST)))
 
 # Attach the flag value definitions to the various release configurations.
-$(call declare-release-config, cp2a, $(local_dir)build_config/cp2a.scl)
+$(call declare-release-config, cp4a, $(local_dir)build_config/cp4a.scl)
 
 local_dir :=
