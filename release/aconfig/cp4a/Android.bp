@@ -14,7 +14,7 @@
 // limitations under the License.
 
 aconfig_value_set {
-    name: "aconfig_value_set-lineage-cp2a",
+    name: "aconfig_value_set-lineage-cp4a",
     srcs: [
         "*/Android.bp",
     ],
