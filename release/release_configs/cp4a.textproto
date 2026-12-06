@@ -1,0 +1,4 @@
+name: "cp4a"
+inherits: "mainline_2026_09"
+inherits: "cp3a"
+aconfig_value_sets: "aconfig_value_set-lineage-cp4a"
