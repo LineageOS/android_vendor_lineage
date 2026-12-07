@@ -16,6 +16,24 @@
       "message": "sm8550 and sm8850 changes are lacking Verified+1 votes",
       "revId": "ed7a27117b1995aeb6175f9bc548236366992bcc",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "648d8b59_64d542d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-07T00:26:27Z",
+      "side": 1,
+      "message": "I verified sm8550 on my end. Now sm8850 is up to Luk.",
+      "parentUuid": "8cab3d99_7d1f7baf",
+      "revId": "ed7a27117b1995aeb6175f9bc548236366992bcc",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
