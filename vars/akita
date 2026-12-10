@@ -2,16 +2,16 @@
 
 # Updated semi-manually via pixel/update-any-var.sh
 
-readonly build_id="CP4A.261105.040.A1"
+readonly build_id="CP4A.261205.008.B2"
 
 # Updated automatically via pixel/update-device-vars.sh
 
-readonly build_number="16581829"
+readonly build_number="16937301"
 
-readonly image_url="https://dl.google.com/dl/android/aosp/akita-cp4a.261105.040.a1-factory-4a6a21e9.zip"
-readonly image_sha256="4a6a21e9ee0f2c5c3421a28edc270ce01dfeb62356234a70eae17b021e614a62"
+readonly image_url="https://dl.google.com/dl/android/aosp/akita-cp4a.261205.008.b2-factory-004e5f3a.zip"
+readonly image_sha256="004e5f3a726f6f34bda82af28253b55c1ef608423e38d50d556df3731fe0d9da"
 
-readonly flash_url="https://flash.android.com/build/16581829?target=akita-user&signed"
+readonly flash_url="https://flash.android.com/build/16937301?target=akita-user&signed"
 
-readonly ota_url="https://dl.google.com/dl/android/aosp/akita-ota-cp4a.261105.040.a1-aa020a42.zip"
-readonly ota_sha256="aa020a4270105a497a7fcc72ad3625d316ca57ae29534539f4144609b4f242c9"
+readonly ota_url="https://dl.google.com/dl/android/aosp/akita-ota-cp4a.261205.008.b2-a909b014.zip"
+readonly ota_sha256="a909b0144e0b771b14c8c1a37ab070a64d0569ec6bc1bc2dd6802901f6182830"

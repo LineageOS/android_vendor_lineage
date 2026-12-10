@@ -2,16 +2,16 @@
 
 # Updated semi-manually via pixel/update-any-var.sh
 
-readonly build_id="CP4A.261105.040.A1"
+readonly build_id="CP4A.261205.008.B2"
 
 # Updated automatically via pixel/update-device-vars.sh
 
-readonly build_number="16581829"
+readonly build_number="16937301"
 
-readonly image_url="https://dl.google.com/dl/android/aosp/cheetah-cp4a.261105.040.a1-factory-b255f8dd.zip"
-readonly image_sha256="b255f8dd30041fad74cb4985f26770b37643914f9fa5eea5a18b1f92e0b45e91"
+readonly image_url="https://dl.google.com/dl/android/aosp/cheetah-cp4a.261205.008.b2-factory-862d8cbe.zip"
+readonly image_sha256="862d8cbe33f712263652dc61cce5df69cb637c079f5c5a3ca0236d3457bdd326"
 
-readonly flash_url="https://flash.android.com/build/16581829?target=cheetah-user&signed"
+readonly flash_url="https://flash.android.com/build/16937301?target=cheetah-user&signed"
 
-readonly ota_url="https://dl.google.com/dl/android/aosp/cheetah-ota-cp4a.261105.040.a1-823d31ce.zip"
-readonly ota_sha256="823d31cea3ec93a074fafd861c3eb0f213619c20b6653749f3b5b3e9d0bbc006"
+readonly ota_url="https://dl.google.com/dl/android/aosp/cheetah-ota-cp4a.261205.008.b2-12c971bd.zip"
+readonly ota_sha256="12c971bd022c9aaab400d4e298fd9318eef93455dd557585be53905d1a8d2fa6"
