@@ -2,16 +2,16 @@
 
 # Updated semi-manually via pixel/update-any-var.sh
 
-readonly build_id="CP4A.261105.040.A1"
+readonly build_id="CP4A.261205.008.B2"
 
 # Updated automatically via pixel/update-device-vars.sh
 
-readonly build_number="16581829"
+readonly build_number="16937301"
 
-readonly image_url="https://dl.google.com/dl/android/aosp/tangorpro-cp4a.261105.040.a1-factory-fdb9a7be.zip"
-readonly image_sha256="fdb9a7be1bcb236efe8bac94d52721b6da14285fd376447c6699cba790d1dd94"
+readonly image_url="https://dl.google.com/dl/android/aosp/tangorpro-cp4a.261205.008.b2-factory-0b18094c.zip"
+readonly image_sha256="0b18094cabd834f3ef9b346425b52f666d608fa03ac7a681f480f7a62d31fc36"
 
-readonly flash_url="https://flash.android.com/build/16581829?target=tangorpro-user&signed"
+readonly flash_url="https://flash.android.com/build/16937301?target=tangorpro-user&signed"
 
-readonly ota_url="https://dl.google.com/dl/android/aosp/tangorpro-ota-cp4a.261105.040.a1-54e27c3b.zip"
-readonly ota_sha256="54e27c3b664dd7311eb6e9846e36c14a711dee3fc0105f8b5a2c87d23ee64093"
+readonly ota_url="https://dl.google.com/dl/android/aosp/tangorpro-ota-cp4a.261205.008.b2-e1230961.zip"
+readonly ota_sha256="e12309611d5342821607b62f06d22d350ff1b63bb719e370c8672c1f10721008"
