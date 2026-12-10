@@ -2,16 +2,16 @@
 
 # Updated semi-manually via pixel/update-any-var.sh
 
-readonly build_id="CP4A.261105.040.A1"
+readonly build_id="CP4A.261205.008.B2"
 
 # Updated automatically via pixel/update-device-vars.sh
 
-readonly build_number="16581829"
+readonly build_number="16937301"
 
-readonly image_url="https://dl.google.com/dl/android/aosp/komodo-cp4a.261105.040.a1-factory-ef15b7ca.zip"
-readonly image_sha256="ef15b7ca51ba393a836cbb07727d9b24aeecec80a9a40b11d5fe0dcef63a3aa5"
+readonly image_url="https://dl.google.com/dl/android/aosp/komodo-cp4a.261205.008.b2-factory-323a32e6.zip"
+readonly image_sha256="323a32e68014b47d6b88d0f4041f00822a14f7677eeaf9c652202ae67bd44053"
 
-readonly flash_url="https://flash.android.com/build/16581829?target=komodo-user&signed"
+readonly flash_url="https://flash.android.com/build/16937301?target=komodo-user&signed"
 
-readonly ota_url="https://dl.google.com/dl/android/aosp/komodo-ota-cp4a.261105.040.a1-e1740855.zip"
-readonly ota_sha256="e174085532dbb9e588c67d489b5f4d0165a2d7dfaa6051984e5b38422fb24266"
+readonly ota_url="https://dl.google.com/dl/android/aosp/komodo-ota-cp4a.261205.008.b2-507eb8b8.zip"
+readonly ota_sha256="507eb8b8c66ff5a11840c0386d7a8678d2feaabaf531e1537936db1aedf2633e"

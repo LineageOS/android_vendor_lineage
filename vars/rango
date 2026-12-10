@@ -2,16 +2,16 @@
 
 # Updated semi-manually via pixel/update-any-var.sh
 
-readonly build_id="CP4A.261105.040.A1"
+readonly build_id="CP4A.261205.008.B3"
 
 # Updated automatically via pixel/update-device-vars.sh
 
-readonly build_number="16581829"
+readonly build_number="16940461"
 
-readonly image_url="https://dl.google.com/dl/android/aosp/rango-cp4a.261105.040.a1-factory-3fc4f4f2.zip"
-readonly image_sha256="3fc4f4f23ca01be4ba6b57bec9bcb5df28c98af6e61438b80846e728af0e3f2a"
+readonly image_url="https://dl.google.com/dl/android/aosp/rango-cp4a.261205.008.b3-factory-72696ce7.zip"
+readonly image_sha256="72696ce76a27f4cbfc5e0061e3ff09e7793c157bd27dba4fff921c0c6cc97371"
 
-readonly flash_url="https://flash.android.com/build/16581829?target=rango-user&signed"
+readonly flash_url="https://flash.android.com/build/16940461?target=rango-user&signed"
 
-readonly ota_url="https://dl.google.com/dl/android/aosp/rango-ota-cp4a.261105.040.a1-146023b3.zip"
-readonly ota_sha256="146023b367af1cac5ed6b190f451b7648c3d15d1b3a2bba0c8458dcd2ed17e16"
+readonly ota_url="https://dl.google.com/dl/android/aosp/rango-ota-cp4a.261205.008.b3-81d9e746.zip"
+readonly ota_sha256="81d9e74619a9909d88a4dafb5d045da8f78b6c77ca78ace0ea4fc4992496c4f8"
