@@ -2,16 +2,16 @@
 
 # Updated semi-manually via pixel/update-any-var.sh
 
-readonly build_id="CP4A.261105.040.A1"
+readonly build_id="CP4A.261205.008.B3"
 
 # Updated automatically via pixel/update-device-vars.sh
 
-readonly build_number="16581829"
+readonly build_number="16940461"
 
-readonly image_url="https://dl.google.com/dl/android/aosp/mustang-cp4a.261105.040.a1-factory-92ffc289.zip"
-readonly image_sha256="92ffc289837894d19ac1e91eb14b2718be597105dcfa4513c5403f5efb1f19df"
+readonly image_url="https://dl.google.com/dl/android/aosp/mustang-cp4a.261205.008.b3-factory-256b98d7.zip"
+readonly image_sha256="256b98d78764745b86d1f228fff0e362bb3270ac11fac6f244a0979fa6dddab5"
 
-readonly flash_url="https://flash.android.com/build/16581829?target=mustang-user&signed"
+readonly flash_url="https://flash.android.com/build/16940461?target=mustang-user&signed"
 
-readonly ota_url="https://dl.google.com/dl/android/aosp/mustang-ota-cp4a.261105.040.a1-739cd1e6.zip"
-readonly ota_sha256="739cd1e6a989c28f008a975a5d6d159fdcc28a8c6f61c5040455f9f98ef0d0fb"
+readonly ota_url="https://dl.google.com/dl/android/aosp/mustang-ota-cp4a.261205.008.b3-d0e25231.zip"
+readonly ota_sha256="d0e2523102130d65e84ac9ade63c85efedb90be12e7798cd80fa4eb985bd2774"
