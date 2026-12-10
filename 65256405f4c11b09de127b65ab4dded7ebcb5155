@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41644ad6_671ae819",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38996
+      },
+      "writtenOn": "2026-12-10T09:58:33Z",
+      "side": 1,
+      "message": "LineageOS",
+      "revId": "65256405f4c11b09de127b65ab4dded7ebcb5155",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
