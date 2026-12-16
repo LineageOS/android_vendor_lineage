@@ -13,6 +13,12 @@ qcom_group_revision[msmnile]=LA.UM.9.1.r1-16400-SMxxx0.QSSI14.0
 qcom_group_revision[kona]=LA.UM.9.12.r1-18500-SMxx50.QSSI14.0
 # https://git.codelinaro.org/clo/la/platform/hardware/qcom/audio/-/tags?sort=updated_desc&search=LA.UM.9.14.r1
 qcom_group_revision[lahaina]=LA.UM.9.14.r1-26700-LAHAINA.QSSI16.0
+# https://git.codelinaro.org/clo/la/platform/hardware/qcom/audio-ar/-/tags?sort=updated_desc&search=AUDIO_IOT.LA.11.0.r2
+qcom_group_revision[lahaina-6.12-audio]=AUDIO_IOT.LA.11.0.r2-06800-LAHAINA.0
+# https://git.codelinaro.org/clo/la/device/qcom/sepolicy_vndr/-/tags?sort=updated_desc&search=LA.VENDOR.16.2.1.r1
+qcom_group_revision[lahaina-6.12-vendor]=LA.VENDOR.16.2.1.r1-11800-LAHAINA.0
+# https://git.codelinaro.org/clo/la/platform/vendor/qcom-opensource/wfd-commonsys/-/tags?sort=updated_desc&search=VIDEO.LA.5.1.r1
+qcom_group_revision[lahaina-6.12-video]=VIDEO.LA.5.1.r1-06400-LAHAINA1.0
 # https://git.codelinaro.org/clo/la/device/qcom/sepolicy_vndr/-/tags?sort=updated_desc&search=LA.VENDOR.1.0.r1
 qcom_group_revision[waipio-vendor]=LA.VENDOR.1.0.r1-29900-WAIPIO.QSSI16.0
 # https://git.codelinaro.org/clo/la/device/qcom/sepolicy_vndr/-/tags?sort=updated_desc&search=LA.VENDOR.15.4.1.r1
