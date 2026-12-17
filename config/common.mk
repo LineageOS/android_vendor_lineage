@@ -306,3 +306,7 @@ include vendor/lineage/config/version.mk
 
 -include $(WORKSPACE)/build_env/image-auto-bits.mk
 -include vendor/lineage/config/partner_gms.mk
+
+# Bitmap max size 300 MB
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.hwui.max_texture_allocation_size=314572800
