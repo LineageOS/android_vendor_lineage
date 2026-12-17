@@ -265,6 +265,10 @@ PRODUCT_PRODUCT_PROPERTIES += \
     debug.sf.enable_transaction_tracing=false
 endif
 
+# Bitmap max size 300 MB
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.hwui.max_texture_allocation_size=314572800
+
 # SetupWizard
 PRODUCT_PRODUCT_PROPERTIES += \
     setupwizard.theme=glif_expressive \
