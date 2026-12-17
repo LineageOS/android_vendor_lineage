@@ -265,6 +265,10 @@ PRODUCT_PRODUCT_PROPERTIES += \
     debug.sf.enable_transaction_tracing=false
 endif
 
+# Bitmap max size 300 MB
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.hwui.max_texture_allocation_size=314572800
+
 # Audio files
 $(call inherit-product, vendor/lineage/audio/audio.mk)
 
