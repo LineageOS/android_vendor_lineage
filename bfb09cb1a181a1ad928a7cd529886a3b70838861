@@ -34,6 +34,24 @@
       "parentUuid": "3d209d0c_ec2fbcd5",
       "revId": "bfb09cb1a181a1ad928a7cd529886a3b70838861",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ed88254_0c93a1f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-18T21:33:21Z",
+      "side": 1,
+      "message": "I didn\u0027t verify myself. Can you +v?",
+      "parentUuid": "ccfcd2f3_32244410",
+      "revId": "bfb09cb1a181a1ad928a7cd529886a3b70838861",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
