@@ -86,3 +86,8 @@ PRODUCT_PACKAGES += \
     LineageBlackTheme \
     ThemePicker \
     ThemesStub
+
+# WiFi Display
+ifneq ($(TARGET_PROVIDES_WFD),true)
+$(call inherit-product, hardware/lineage/wfd/wfd.mk)
+endif
