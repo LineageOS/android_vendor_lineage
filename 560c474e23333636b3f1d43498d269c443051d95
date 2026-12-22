@@ -33,6 +33,24 @@
       "message": "Doesn\u0027t this depend on the tablet\u0027s rounded corners?",
       "revId": "560c474e23333636b3f1d43498d269c443051d95",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7b51857_116df12b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25732
+      },
+      "writtenOn": "2026-12-22T21:23:55Z",
+      "side": 1,
+      "message": "These values assume no rounded corners, which is the AOSP default, we need some padding to match the new vertical padding imho, else the clock is too close to the horizontal border",
+      "parentUuid": "6a5460e2_ecbd1ef6",
+      "revId": "560c474e23333636b3f1d43498d269c443051d95",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
