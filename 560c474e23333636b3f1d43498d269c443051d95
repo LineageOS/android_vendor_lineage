@@ -51,6 +51,24 @@
       "parentUuid": "6a5460e2_ecbd1ef6",
       "revId": "560c474e23333636b3f1d43498d269c443051d95",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef8a20ef_87c64b12",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25732
+      },
+      "writtenOn": "2026-12-22T21:26:12Z",
+      "side": 1,
+      "message": "New: https://imgur.com/a/sGOXJeW",
+      "parentUuid": "e7b51857_116df12b",
+      "revId": "560c474e23333636b3f1d43498d269c443051d95",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
