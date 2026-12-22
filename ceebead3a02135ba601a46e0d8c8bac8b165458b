@@ -16,6 +16,24 @@
       "message": "```suggestion\n# Wi-Fi Display\n```",
       "revId": "ceebead3a02135ba601a46e0d8c8bac8b165458b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c0e1f53_eb6d0614",
+        "filename": "config/common_mobile.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-12-22T14:06:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dc17076b_4ca3f39c",
+      "revId": "ceebead3a02135ba601a46e0d8c8bac8b165458b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
