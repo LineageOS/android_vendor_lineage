@@ -88,7 +88,8 @@ fi
 ### Mount helpers ###
 #####################
 determine_system_mount() {
-  if grep -q -e"^$SYSDEV" /proc/mounts; then
+  # Without a system partition SYSDEV is "/", which would match and unmount every block device
+  if [ -b "$SYSDEV" ] && grep -q -e"^$SYSDEV" /proc/mounts; then
     umount $(grep -e"^$SYSDEV" /proc/mounts | cut -d" " -f2)
   fi
 
