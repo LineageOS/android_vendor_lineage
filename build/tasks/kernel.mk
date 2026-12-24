@@ -760,6 +760,7 @@ $(TARGET_PREBUILT_INT_KERNEL): $(DEPMOD) $(KERNEL_MODULES_PARTITION_FILE_LIST) $
 		./tools/bazel \
 			--output_user_root=$(abspath $(KERNEL_BAZEL_OUT)) \
 			--output_root=$(abspath $(KERNEL_BAZEL_OUT)) \
+			--local_startup_timeout_secs=600 \
 			run \
 			--experimental_convenience_symlinks=ignore \
 			--cpu=$(KERNEL_ARCH) \
