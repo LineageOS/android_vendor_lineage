@@ -7,6 +7,7 @@ include vendor/lineage/config/aosp_audio.mk
 
 # Include Lineage audio files
 include vendor/lineage/config/lineage_audio.mk
+$(call inherit-product, vendor/lineage/audio/audio.mk)
 
 # Default notification/alarm sounds
 PRODUCT_PRODUCT_PROPERTIES += \
