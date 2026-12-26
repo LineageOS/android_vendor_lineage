@@ -103,6 +103,23 @@
       "message": "Ping?",
       "revId": "560c474e23333636b3f1d43498d269c443051d95",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5f501d3_f9a0d8d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-26T19:28:44Z",
+      "side": 1,
+      "message": "frameworks/base/packages/SystemUI/res/values/dimens.xml\n467:    \u003cdimen name\u003d\"status_bar_padding_start\"\u003e4dp\u003c/dimen\u003e\n470:    \u003cdimen name\u003d\"status_bar_padding_end\"\u003e4dp\u003c/dimen\u003e\n\nframeworks/base/packages/SystemUI/res/values-sw600dp/dimens.xml\n32:    \u003cdimen name\u003d\"status_bar_padding_end\"\u003e0dp\u003c/dimen\u003e\n\ndevice/google/tangorpro/overlay/SystemUITitanOverlayVendorTangorpro/res/values/dimens.xml\n8:    \u003cdimen name\u003d\"status_bar_padding_start\"\u003e0dp\u003c/dimen\u003e\n\nSo on tangorpro, without this patch, padding is 0dp. After this patch it would become 8dp at start and 0dp at the end, because of the sw600dp res in SystemUI. Does this patch even work properly on sw600dp?",
+      "revId": "560c474e23333636b3f1d43498d269c443051d95",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
