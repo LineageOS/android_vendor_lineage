@@ -138,6 +138,24 @@
       "parentUuid": "b5f501d3_f9a0d8d5",
       "revId": "560c474e23333636b3f1d43498d269c443051d95",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "35945e15_e0374f18",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-26T20:12:49Z",
+      "side": 1,
+      "message": "Well without also overlaying the sw600dp res, this overlay won\u0027t have any effect on sw600dp tablets, at least with my experience on other tablet overlays. I\u0027ll try to find some time to test on tangorpro",
+      "parentUuid": "08f86237_cf9762de",
+      "revId": "560c474e23333636b3f1d43498d269c443051d95",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
