@@ -156,6 +156,24 @@
       "parentUuid": "08f86237_cf9762de",
       "revId": "560c474e23333636b3f1d43498d269c443051d95",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef79ca16_fab0f35f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-27T02:11:15Z",
+      "side": 1,
+      "message": "As expected, this commit isn\u0027t working properly as it doesn\u0027t override sw600dp:\n```\n$ adb shell cmd overlay lookup com.android.systemui com.android.systemui:dimen/status_bar_padding_start\n8.0dip\n$ adb shell cmd overlay lookup com.android.systemui com.android.systemui:dimen/status_bar_padding_end\n0.0dip\n```",
+      "parentUuid": "35945e15_e0374f18",
+      "revId": "560c474e23333636b3f1d43498d269c443051d95",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
