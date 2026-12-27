@@ -34,6 +34,24 @@
       "parentUuid": "b487097f_e755a357",
       "revId": "7ad86b253c1ddc8296dddb9c012bb695bcc2b63a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6cc907ec_4c78ed2e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-27T17:16:18Z",
+      "side": 1,
+      "message": "You\u0027ll have to make this commit a standalone RRO that goes to vendor",
+      "parentUuid": "2cd01201_7622815e",
+      "revId": "7ad86b253c1ddc8296dddb9c012bb695bcc2b63a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
