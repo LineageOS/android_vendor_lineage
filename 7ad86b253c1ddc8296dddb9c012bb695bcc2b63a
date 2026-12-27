@@ -16,6 +16,24 @@
       "message": "This works with https://review.lineageos.org/c/LineageOS/android_device_google_tangorpro/+/524329",
       "revId": "7ad86b253c1ddc8296dddb9c012bb695bcc2b63a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2cd01201_7622815e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25732
+      },
+      "writtenOn": "2026-12-27T17:13:52Z",
+      "side": 1,
+      "message": "idk, can\u0027t we give vendor/lineage overlay less priority? I wouldn\u0027t like to force device trees to move stuff that should live in vendor to product...",
+      "parentUuid": "b487097f_e755a357",
+      "revId": "7ad86b253c1ddc8296dddb9c012bb695bcc2b63a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
