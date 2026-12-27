@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b487097f_e755a357",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-27T17:11:37Z",
+      "side": 1,
+      "message": "This works with https://review.lineageos.org/c/LineageOS/android_device_google_tangorpro/+/524329",
+      "revId": "7ad86b253c1ddc8296dddb9c012bb695bcc2b63a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
