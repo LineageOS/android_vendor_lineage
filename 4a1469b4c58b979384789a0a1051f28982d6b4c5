@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d19683e_bde87b19",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-12-28T01:57:19Z",
+      "side": 1,
+      "message": "just seemed like build should fail if you don\u0027t define uapi headers on bazel build",
+      "revId": "4a1469b4c58b979384789a0a1051f28982d6b4c5",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
