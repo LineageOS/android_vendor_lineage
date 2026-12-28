@@ -33,6 +33,24 @@
       "message": "Needs review but think I like this:\nhttps://review.lineageos.org/c/LineageOS/android_vendor_lineage/+/524521\n\nDoesn\u0027t need devices to specify anything themselves",
       "revId": "3418ba06abefd4a94fed82242493b04618a2e8c6",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d618792b_6a993b9f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-28T06:57:34Z",
+      "side": 1,
+      "message": "I\u0027ll give it a go and rework my topic chain",
+      "parentUuid": "704a65a9_201eb4ab",
+      "revId": "3418ba06abefd4a94fed82242493b04618a2e8c6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
