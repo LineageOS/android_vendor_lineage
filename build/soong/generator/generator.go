@@ -78,6 +78,10 @@ type generatorProperties struct {
 
 	// Declare list of files that should be used for timestamp dependency checking
 	Dep_files []string
+
+	// Directory of the files in $(genDir)/dep_list, which lists what the command depends on.
+	// The command has to write that list, unless this expands to an empty string.
+	Dep_list_root *string
 }
 
 type Module struct {
@@ -255,25 +259,37 @@ func (g *Module) GenerateAndroidBuildActions(ctx android.ModuleContext) {
 		return
 	}
 
-	// Dummy output dep
-	dummyDep := android.PathForModuleGen(ctx, ".dummy_dep")
+	// Hash of the headers, so that modules are only rebuilt if one of them changed
+	headersHash := android.PathForModuleGen(ctx, "generated.headers_hash")
 
 	genDir := android.PathForModuleGen(ctx)
+	outPrefix := lineageExpandVariables(ctx, "$(KERNEL_BUILD_OUT_PREFIX)")
 	manifestPath := android.PathForModuleOut(ctx, "generator.sbox.textproto")
 
 	// Use a RuleBuilder to create a rule that runs the command inside an sbox sandbox.
-	rule := android.NewRuleBuilder(pctx, ctx).Sbox(genDir, manifestPath)
+	rule := android.NewRuleBuilder(pctx, ctx).Sbox(genDir, manifestPath).Restat()
 
 	rule.Command().
 		Text("bash -ec").
 		Text(proptools.ShellEscape(rawCommand)).
-		ImplicitOutput(dummyDep).
 		Implicits(g.inputDeps).
 		Implicits(g.implicitDeps)
 
-	rule.Command().Text("touch").Output(dummyDep)
+	rule.Command().
+		Textf("(cd %s%s && find . -name '*.h' | sort | xargs sha256sum) >", outPrefix, genDir).
+		Output(headersHash)
 
-	g.outputDeps = append(g.outputDeps, dummyDep)
+	depListRoot := lineageExpandVariables(ctx, String(g.properties.Dep_list_root))
+	if depListRoot != "" {
+		// Add the directories to notice new files, and skip missing ones as they always rerun the rule.
+		rule.Command().
+			Textf("(cd %s. && echo -n '%s: ' && sed -E 's|^|%s/|; p; s|/[^/]*$||' %s/dep_list |",
+				outPrefix, headersHash, strings.TrimPrefix(depListRoot, outPrefix), genDir).
+			Text("sort -u | xargs ls -d 2>/dev/null | tr '\\n' ' ') >").
+			DepFile(android.PathForModuleGen(ctx, "generated.headers_hash.d"))
+	}
+
+	g.outputDeps = append(g.outputDeps, headersHash)
 
 	rule.Build("generator", "generate")
 }

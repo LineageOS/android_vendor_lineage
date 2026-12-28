@@ -26,7 +26,9 @@ lineage_generator {
          "(cd $(KERNEL_BUILD_OUT_PREFIX).; " +
          "if [ -n \"$(TARGET_KERNEL_PLATFORM_TARGET)\" ]; then " +
          "    pushd $(KERNEL_PATH); " +
-         "    ./tools/bazel --output_user_root=$(KERNEL_BUILD_OUT_PREFIX)$(genDir)/bazel-out --output_root=$(KERNEL_BUILD_OUT_PREFIX)$(genDir)/bazel-out run --experimental_convenience_symlinks=ignore --cpu=$(KERNEL_ARCH) //$(TARGET_KERNEL_SOURCE):$(TARGET_KERNEL_PLATFORM_TARGET)_uapi_headers_dist -- --destdir=$(KERNEL_BUILD_OUT_PREFIX)$(genDir); " +
+         "    ./tools/bazel --output_user_root=$(KERNEL_BUILD_OUT_PREFIX)$(genDir)/../bazel-out --output_root=$(KERNEL_BUILD_OUT_PREFIX)$(genDir)/../bazel-out run --experimental_convenience_symlinks=ignore --cpu=$(KERNEL_ARCH) //$(TARGET_KERNEL_SOURCE):$(TARGET_KERNEL_PLATFORM_TARGET)_uapi_headers_dist -- --destdir=$(KERNEL_BUILD_OUT_PREFIX)$(genDir); " +
+         "    ./tools/bazel --output_user_root=$(KERNEL_BUILD_OUT_PREFIX)$(genDir)/../bazel-out --output_root=$(KERNEL_BUILD_OUT_PREFIX)$(genDir)/../bazel-out query --repo_env=BAZEL_DO_NOT_DETECT_CPP_TOOLCHAIN=1 --output=label \"kind('source file', deps(//$(TARGET_KERNEL_SOURCE):$(TARGET_KERNEL_PLATFORM_TARGET)_uapi_headers_dist)) union buildfiles(deps(//$(TARGET_KERNEL_SOURCE):$(TARGET_KERNEL_PLATFORM_TARGET)_uapi_headers_dist))\" > $(KERNEL_BUILD_OUT_PREFIX)$(genDir)/dep_list; " +
+         "    sed -i '/^@/d; s|^//||; s|:|/|; s|^/||' $(KERNEL_BUILD_OUT_PREFIX)$(genDir)/dep_list; " +
          "    popd; " +
          "    gzip -d $(genDir)/kernel-uapi-headers.tar.gz; " +
          "    tar -xf $(genDir)/kernel-uapi-headers.tar -C $(genDir); " +
@@ -52,6 +54,9 @@ lineage_generator {
         "arch/$(KERNEL_ARCH)/include/**/*",
         "techpack/audio/include/**/*",
     ],
+
+    // The files bazel depends on are relative to the kernel
+    dep_list_root: "$(KERNEL_PATH)",
 
     tool_files: [":clean_headers.sh"],
 }
