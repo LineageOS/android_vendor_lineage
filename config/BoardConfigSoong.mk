@@ -44,6 +44,9 @@ else ifneq (,$(filter mdpi hdpi xhdpi xxhdpi xxxhdpi,$(PRODUCT_AAPT_PREF_CONFIG)
 # If PRODUCT_AAPT_PREF_CONFIG includes a dpi bucket, then use that value.
 lineage_charger_density := $(PRODUCT_AAPT_PREF_CONFIG)
 endif
+ifeq ($(TARGET_CHARGER_MONOCHROME),true)
+lineage_charger_density := mono
+endif
 $(call soong_config_set,lineage_charger,density,$(lineage_charger_density))
 
 # Libui
