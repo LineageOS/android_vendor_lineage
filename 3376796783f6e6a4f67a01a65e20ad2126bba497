@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1af24a06_a527d10a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24442
+      },
+      "writtenOn": "2026-12-29T15:07:39Z",
+      "side": 1,
+      "message": "Required for duchamp, been tested it and on ansuz",
+      "revId": "3376796783f6e6a4f67a01a65e20ad2126bba497",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
