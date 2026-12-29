@@ -5,7 +5,15 @@ if [ -z "$(which convert)" ] || [ -z "$(which pngcrush)" ]; then
     exit 1
 fi
 
-for DENSITY in mdpi:160 hdpi:240 xhdpi:320 xxhdpi:480 xxxhdpi:640; do
+svg_source() {
+    if [ "$1" = "mono" ]; then
+        sed 's/#181818/#595959/; s/#167c80/white/; s/#c62828/white/' $2
+    else
+        cat $2
+    fi
+}
+
+for DENSITY in ${@:-mdpi:160 hdpi:240 xhdpi:320 xxhdpi:480 xxxhdpi:640 mono:240}; do
     DPI=$(echo $DENSITY | cut -f1 -d ':')
     WIDTH=$(echo $DENSITY | cut -f2 -d ':')
 
@@ -14,7 +22,7 @@ for DENSITY in mdpi:160 hdpi:240 xhdpi:320 xxhdpi:480 xxxhdpi:640; do
 
     for SVG in svg/*.svg; do
         PNG="$DPI/$(basename $SVG | cut -f1 -d '.').png"
-        convert -density $WIDTH -resize ${WIDTH}x${WIDTH} $SVG png24:$PNG
+        svg_source $DPI $SVG | convert -density $WIDTH -resize ${WIDTH}x${WIDTH} svg:- png24:$PNG
     done
 
     SCALEFILE="$DPI/battery_scale.png"
