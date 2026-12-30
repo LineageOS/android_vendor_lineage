@@ -16,6 +16,24 @@
       "message": "Can we at least merge this one?",
       "revId": "785698d9a07fc813b5d55c5f2c9642a9c7347e6d",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9af5d120_12ef44bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25732
+      },
+      "writtenOn": "2026-12-30T18:12:11Z",
+      "side": 1,
+      "message": "Agreed",
+      "parentUuid": "904be052_416bec26",
+      "revId": "785698d9a07fc813b5d55c5f2c9642a9c7347e6d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
