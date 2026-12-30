@@ -911,25 +911,6 @@ function sort-blobs-list() {
     $T/tools/extract-utils/sort-blobs-list.py $@
 }
 
-function fixup_common_out_dir() {
-    common_out_dir=$(_get_build_var_cached OUT_DIR)/target/common
-    target_device=$(_get_build_var_cached TARGET_DEVICE)
-    common_target_out=common-${target_device}
-    if [ ! -z $LINEAGE_FIXUP_COMMON_OUT ]; then
-        if [ -d ${common_out_dir} ] && [ ! -L ${common_out_dir} ]; then
-            mv ${common_out_dir} ${common_out_dir}-${target_device}
-            ln -s ${common_target_out} ${common_out_dir}
-        else
-            [ -L ${common_out_dir} ] && rm ${common_out_dir}
-            mkdir -p ${common_out_dir}-${target_device}
-            ln -s ${common_target_out} ${common_out_dir}
-        fi
-    else
-        [ -L ${common_out_dir} ] && rm ${common_out_dir}
-        mkdir -p ${common_out_dir}
-    fi
-}
-
 function build_kernel() {
     if [[ "${SKIP_KERNEL_BUILD}" == "true" || "${SKIP_KERNEL_BUILD}" == "1" ]]; then
         echo "Skipping kernel build"
